@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Someone Special</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="floating-hearts" id="heartsContainer"></div>
+
+  <header class="hero">
+    <p class="eyebrow">A little corner of the internet, just for you</p>
+    <h1>Hey <span class="highlight">[Koyel]</span> ✨</h1>
+    <p class="subtitle">
+      Kuch baatein text mein kehna mushkil hota hai, isliye socha tumhare liye kuch special bana doon.
+    </p>
+    <a href="#letter-section" class="btn-primary">Open Your Surprise</a>
+  </header>
+
+  <section id="letter-section" class="section">
+    <h2>A Secret Note For You</h2>
+    <p class="hint">Envelope par click/tap karein</p>
+
+    <div class="envelope-wrapper" id="envelope">
+      <div class="envelope">
+        <div class="flap"></div>
+        <div class="letter">
+          <p class="letter-title">Dear [Koyel],</p>
+          <p>
+            Jab se tumse baat shuru hui hai, har normal din bhi thoda zyada khaas lagne laga hai.
+            Tumhari smile aur tumhara vibe sach mein bahut rare hai.
+          </p>
+          <p class="sign">— Tumhara Secret Admirer</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>3 Things I Really Like About You</h2>
+    <p class="hint">Har card par tap karein</p>
+
+    <div class="cards-grid">
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">01 ✨<br /><span>Tap to see</span></div>
+          <div class="flip-card-back">
+            Tumhari smile kisi ka bhi mood ek second mein theek kar sakti hai.
+          </div>
+        </div>
+      </div>
+
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">02 💫<br /><span>Tap to see</span></div>
+          <div class="flip-card-back">
+            Tumse baat karte waqt time ka pata hi nahi chalta — sab kuch effortless lagta hai.
+          </div>
+        </div>
+      </div>
+
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">03 🌸<br /><span>Tap to see</span></div>
+          <div class="flip-card-back">
+            Tumhara kindness aur chhoti-chhoti cheezon par khush hona sabse cute lagta hai.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section date-section">
+    <h2>One Last Question...</h2>
+    <p class="subtitle">Kya tum mere saath ek coffee date par chalogi? ☕</p>
+
+    <div class="btn-group">
+      <button id="yesBtn" class="btn-primary">Yes, I'd love to! 💕</button>
+      <button id="noBtn" class="btn-secondary">Maybe later 😅</button>
+    </div>
+
+    <p id="responseMsg" class="response-msg"></p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
